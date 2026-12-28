@@ -1,0 +1,48 @@
+{
+  "managed_files": {
+    ".coderabbit.yaml": {
+      "mode": "managed",
+      "sha256": "436915afc9c5488e46b4ee0d9278075a0b76411a3b0734c486df4839a81c782d"
+    },
+    ".editorconfig": {
+      "mode": "managed",
+      "sha256": "d3bf4c5981fabdffc579b32f5ab3b4b3b8799ef108737d1958c1e8b3a4cee917"
+    },
+    ".gitguardian.yaml": {
+      "mode": "managed",
+      "sha256": "254239e3422509a9c485a2c05ca10bc4e9222885c6d6438f3a8b16550b94c40d"
+    },
+    ".gitignore": {
+      "mode": "merge",
+      "sha256": "1d8d73c13684602d4223910a3b29cba74e882ad8cd0e4c0aa619589d1ac82168"
+    },
+    ".prettierignore": {
+      "mode": "managed",
+      "sha256": "f9892cd5a1f11a4a3e620d7c7f10d88cea38464d071a231e58e87a5bbe192d9d"
+    },
+    ".prettierrc.yaml": {
+      "mode": "managed",
+      "sha256": "9f8145d230a76a9553764b07b0a79fac40145e2c0650f99a31a9de638f5bc7e8"
+    },
+    "cliff.toml": {
+      "mode": "managed",
+      "sha256": "a9e3647477dcbecabd6f295c9c93c6eea6c233d501e6d18eab90b4575b05353a"
+    },
+    "lefthook.yml": {
+      "mode": "managed",
+      "sha256": "7836276982aa5bd0fbed165fc86269a9e1b7c8aaa412d052ec0472887f725fd3"
+    },
+    "renovate.json": {
+      "mode": "managed",
+      "sha256": "8424f6b4a630c235a9510e46b10cc22fbbc1c8d720b5a787ed720ef30da72394"
+    },
+    "scripts/hooks/validate-commit-message.ps1": {
+      "mode": "managed",
+      "sha256": "301b8572ab535083479c60c7bf0656959e9682e3c8ea027c8323a28156900cb9"
+    }
+  },
+  "provider": "archestra",
+  "schema_version": 1,
+  "standards_commit": "ab821fbddc6bef592055c6fcb7016e7abddcf236",
+  "standards_repository": "GurdipSCode/devops-buildkite-pipeline-templates"
+}
